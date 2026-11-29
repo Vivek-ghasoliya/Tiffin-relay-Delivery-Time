@@ -1,0 +1,13 @@
+.venv/
+.git/
+.github/
+.dvc/
+.pytest_cache/
+__pycache__/
+*.pyc
+data/
+mlruns/
+reports/
+tests/
+k8s/
+*.md
