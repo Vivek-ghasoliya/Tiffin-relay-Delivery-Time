@@ -38,31 +38,25 @@ data_issues:
     true_levels: null      # how many real categories there are after cleaning
 
 tracking:
-  experiment_name: null
-  best_run_id: null        # the MLflow run id of your v1 model
-  registered_model_name: null
-  champion_version: null
+  experiment_name: "mp253_tiffin_relay"
+  best_run_id: "8c25221f5fb34cd5b11ccfbd2e65292b" # the MLflow run id of your v1 model
+  registered_model_name: "mp253-tiffin-delivery"
+  champion_version: "3"
 
 monitoring:
   psi:                     # cleaned train.csv vs later.csv, 10 bins
-    distance_km: null
-    tiffins: null
-    handovers: null
-    wait_at_station_min: null
-    rider_age: null
-    temp_c: null
-  most_drifted_feature: null
+    distance_km: 5.232303
+    tiffins: 0.025244
+    handovers: 0.011291
+    wait_at_station_min: 0.040964
+    rider_age: 0.028859
+    temp_c: 0.044257
+  most_drifted_feature: "distance_km"
   mae_by_group:            # v1 on later.csv, per value of route_zone
-    'Central': null
-    'Suburb': null
-    'Old City': null
-  worst_served_group: null
-  mae_v1_on_check: null    # v1 on the last 30% of later.csv (by date)
-  mae_v2_on_check: null    # v2 on the same rows
-  decision: null           # promote or keep
-
-  tracking:
-  experiment_name: "mp253_tiffin_relay"
-  best_run_id: "8c25221f5fb34cd5b11ccfbd2e65292b"
-  registered_model_name: "mp253-tiffin-delivery"
-  champion_version: "2"
+    'Central': 4.201199
+    'Suburb': 4.006688
+    'Old City': 19.835722
+  worst_served_group: "Old City"
+  mae_v1_on_check: 10.127739 # v1 on the last 30% of later.csv (by date)
+  mae_v2_on_check: 5.428564  # v2 on the same rows
+  decision: "promote"        # promote or keep
